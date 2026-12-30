@@ -1,3 +1,3 @@
-# Brosverm
+# Broswarm
 
-Co-op-spill for to. Spill her: https://bror-ctrl.github.io/brosverm/
+Co-op-spill for opptil fire. Spill her: https://bror-ctrl.github.io/brosverm/
