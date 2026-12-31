@@ -4791,7 +4791,7 @@ void main() {
 #ifdef USE_INSTANCING
  { vec3 io = (modelMatrix * instanceMatrix * vec4(0.,0.,0.,1.)).xyz, cd = cameraPosition - io; float sc = length(instanceMatrix[1].xyz); if(length(cd.xz) < box.x*sc + .15 && cd.y > -.5 && cd.y < box.y*sc + .2) transformed = vec3(0.); }
 #endif
-`;function Nr(e=1,t,n){let i=new Ot({color:"#07070b",side:Ki});return i.onBeforeCompile=r=>{t&&Object.assign(r.uniforms,t),n&&(r.uniforms.box={value:n}),r.vertexShader=r.vertexShader.replace("#include <common>",`#include <common>
+`;function Gr(e=1,t,n){let i=new Ot({color:"#07070b",side:Zi});return i.onBeforeCompile=r=>{t&&Object.assign(r.uniforms,t),n&&(r.uniforms.box={value:n}),r.vertexShader=r.vertexShader.replace("#include <common>",`#include <common>
 attribute vec3 sn;${n?" uniform vec2 box;":""}
 #define OS ${e.toFixed(3)}
 `+(t?zT:"")).replace("#include <begin_vertex>",`#include <begin_vertex>
