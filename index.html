@@ -599,6 +599,10 @@ input[type=text]{border-color:#4d5f8c;background:#070a12}
 .lbn .hit{position:absolute;left:50%;top:0;width:max(100%,8em);height:calc(100% + var(--fh,0px));translate:-50% 0;background:none;border:0;cursor:pointer;pointer-events:auto}.lbn div:has(.hit:hover){background:#2c3a5eee}.lbn .hit:focus-visible{outline:.15em solid #ffd23e}
 .lbf{position:absolute;left:var(--d,0);right:0;bottom:1.3em;display:grid;justify-items:center;gap:.35em;text-align:center;text-shadow:.08em .08em 0 #000;pointer-events:none}.lbf .row2{justify-content:center}.lbf .btn{pointer-events:auto;text-shadow:none}.lbf .rdy{font-size:1.7em;min-width:9em}.lbf .now{align-self:center}.lbf p{margin:0}.lbf p:empty{display:none}.lbf .rtx{order:-1;min-height:0;font-size:1.15em}
 @media(max-width:900px){.lbl{bottom:8em}.lbn b{font-size:1em}.crew.lbn>div{max-width:8em}}
+
+/* emotes in the lobby: the same wheel as in the game, here with the mouse pointer */
+#lbe{font-size:clamp(15px,1.84vh,21px);position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:6}#lbe .ew,#lbe .eo{left:calc(50% + var(--d,0%)/2)}#lbe .ew{top:46%}#lbe .ew path{pointer-events:auto;cursor:pointer}#lbe .ew b,#lbe .ew p{pointer-events:none}#lbe .eo{bottom:10.5em;font-size:1.25em;pointer-events:auto;cursor:pointer;animation:pop .3s cubic-bezier(.2,1.5,.4,1)}
+#lbe .wd{position:absolute;left:0;top:0;font-weight:400;white-space:nowrap;text-shadow:.07em .07em 0 #000,0 0 .12em #000}.crew.lbn>div{transition:opacity .15s}
 </style>
 </head>
 <body>
