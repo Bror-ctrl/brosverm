@@ -603,6 +603,18 @@ input[type=text]{border-color:#4d5f8c;background:#070a12}
 /* emotes in the lobby: the same wheel as in the game, here with the mouse pointer */
 #lbe{font-size:clamp(15px,1.84vh,21px);position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:6}#lbe .ew,#lbe .eo{left:calc(50% + var(--d,0%)/2)}#lbe .ew{top:46%}#lbe .ew path{pointer-events:auto;cursor:pointer}#lbe .ew b,#lbe .ew p{pointer-events:none}#lbe .eo{bottom:10.5em;font-size:1.25em;pointer-events:auto;cursor:pointer;animation:pop .3s cubic-bezier(.2,1.5,.4,1)}
 #lbe .wd{position:absolute;left:0;top:0;font-weight:400;white-space:nowrap;text-shadow:.07em .07em 0 #000,0 0 .12em #000}.crew.lbn>div{transition:opacity .15s}
+/* Warlords (a mode for a play test) */
+.hud.war .slots,.hud.war .skill,.hud.war .combo,.hud.war .multi,.hud.war .diff,.hud.war .time,.hud.war .conv,.hud.war .stats span:nth-child(-n+2){display:none!important}
+.wsp{position:absolute;left:1em;bottom:1.1em;width:17em;height:1.35em;background:#0a0d16d0;border:.14em solid #0a0d16}.wsp i{display:block;height:100%;width:0;background:linear-gradient(#fff8,transparent 55%),var(--c)}.wsp span{position:absolute;left:0;bottom:115%;font-size:1.05em;letter-spacing:.1em;text-shadow:.08em .08em 0 #000}.wsp.on i{animation:wsp .5s infinite alternate}.wsp.on span{color:#ffe27a}@keyframes wsp{to{filter:brightness(1.7)}}
+.wmo{position:absolute;top:1em;left:50%;transform:translateX(-50%);display:flex;gap:.5em;align-items:center;white-space:nowrap;text-shadow:.08em .08em 0 #000}.wmo small{color:#9fd0ff}.wmo small:last-child{color:#ff9a88}.wmo div{display:flex;width:15em;height:.75em;border:.14em solid #0a0d16;background:#0a0d16}.wmo i{background:linear-gradient(#fff6,transparent 50%),#3f8cff}.wmo b{background:linear-gradient(#fff6,transparent 50%),#e23a2a}.hud.war .tc{top:2.2em}
+.wru{position:absolute;right:1em;top:50%;text-align:right;text-shadow:.08em .08em 0 #000}.wru b{font-size:1.5em;color:#ffd23e;font-weight:400}.wru span{margin-left:.6em}.wru div{width:12em;height:.5em;background:#0a0d16d0;border:.12em solid #0a0d16;margin-left:auto}.wru i{display:block;height:100%;background:#ffd23e}
+.wko{position:absolute;right:1em;bottom:.8em;text-align:right;line-height:.85;transform-origin:100% 100%;text-shadow:.08em .08em 0 #000}.wko b{font-weight:400;font-size:3.6em;color:#fff}.wko span{font-size:1.5em;color:#ffb03a;margin-left:.25em}
+.wst{position:absolute;left:50%;top:27%;transform:translateX(-50%);font-size:2.6em;color:#ffd23e;text-shadow:.08em .08em 0 #000;white-space:nowrap}
+.wch{position:absolute;left:50%;bottom:12.5em;transform:translateX(-50%);display:flex;gap:.3em;align-items:center;transition:opacity .25s}.wch i{width:1.5em;height:.4em;background:#0a0d16b0;border:.1em solid #0a0d16}.wch i.on{background:var(--c)}.wch b{font-weight:400;color:#ffd23e;margin-left:.4em;text-shadow:.08em .08em 0 #000}
+.wtip{position:absolute;left:50%;bottom:14.5em;transform:translateX(-50%);white-space:nowrap;text-shadow:.08em .08em 0 #000}.wtip kbd{margin:0 .35em 0 1em}.warab .wk kbd{margin:0 .3em}
+.warab .wk{grid-column:1/-1}.warab kbd,.wtip kbd,.wsp kbd{font:inherit;padding:.05em .45em;background:#e8eefb;color:#0a0d16;border-radius:.2em}.warab kbd,.wtip kbd,.wsp kbd{text-shadow:none}.hud.war .mleg{display:none!important}.wmo small{font-size:1em}
+
+[data-mode=war] small{margin-left:.5em;padding:.05em .4em;background:#ffd23e;color:#0a0d16;font-size:.75em}
 </style>
 </head>
 <body>
